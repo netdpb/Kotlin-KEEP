@@ -285,7 +285,7 @@ In cases where the API surface is large and it is problematic to perform migrati
 
 ### Explicitly ignoring values
 
-In the ideal world, every function call is either explicitly ignorable and not used, or non-ignorable and correctly used by the caller.
+In the ideal world, every non-ignorable function call is correctly used by the caller.
 In the real world, sometimes we need to drop the value even if the API's author does not want us to.
 For those cases, to suppress the checker warning, one can use [underscore as a local variable name](KEEP-0412-underscores-for-local-variables.md):
 
